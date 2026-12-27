@@ -129,6 +129,11 @@ registered with the same e-mail, the monthly checks are added to that key instea
 
 Use the CLI on GitLab, Bitbucket, Jenkins, CircleCI and pre-commit: [`slf-package-guard` on npm](https://www.npmjs.com/package/slf-package-guard) · [source on GitHub](https://github.com/slfguardian/slf-package-guard).
 
+## Website security
+
+- Free external website scan (security headers, TLS, SPF/DMARC, exposed files): [slfguardian.com/scan](https://slfguardian.com/scan)
+- Free security tools: [slfguardian.com/tools](https://slfguardian.com/tools)
+
 ## Terms, privacy and refunds
 
 SLF Guardian · [slfguardian.com](https://slfguardian.com) · team@slfguardian.com. Paid plans are processed by [Polar](https://polar.sh) as merchant of record. Read the [Terms of Service](https://slfguardian.com/terms), [Privacy Policy](https://slfguardian.com/privacy) and [Refund & Cancellation Policy](https://slfguardian.com/refund) (14-day refund on the first paid charge, cancel any time from the Polar customer portal). Contact: team@slfguardian.com or https://slfguardian.com/contact.
