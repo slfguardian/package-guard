@@ -98,8 +98,8 @@ and mark transitive rows with `(transitive)`. Set `scan-lockfiles: false` to che
 | Plan | Price | Checks |
 |---|---|---|
 | Free | $0 | 500 checks per month, renews every month, no card |
-| **Starter** (individuals, small teams) | **$9 / month** | 2,000 checks per month — [subscribe](https://buy.polar.sh/polar_cl_HrAM4nYxKI1GIO4cCxioS6yPQVaPfHAQ2UNGB4P5xaC) |
-| **Team** (private repos, CI at scale) | **$19 / month** | 10,000 checks per month — [subscribe](https://buy.polar.sh/polar_cl_nvGicOsZUjkHvuWJ5ZRe5IHUa8XXsosIMmpL713ZAEc) |
+| **Starter** (individuals, small teams) | **$9 / month** | 2,000 checks per month — [subscribe](https://buy.polar.sh/polar_cl_ebeojkhDpqjxXZOnF7uNKwlxKSQQcgJUONiQ848HWNt) |
+| **Team** (private repos, CI at scale) | **$19 / month** | 10,000 checks per month — [subscribe](https://buy.polar.sh/polar_cl_H8KA293QZ5wlX51nyX4T6R9oLtWv5b1W7jsj00MHm0x) |
 
 One API key can also be used with the [SLF Guardian Security API and MCP server](https://slfguardian.com/api) for AI agents. Each product has its own monthly quota of checks.
 
